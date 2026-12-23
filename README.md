@@ -15,31 +15,31 @@ IT student at ITS Umbria Academy (Digital Infrastructures and Cloud Management, 
 
 | Project | What it shows |
 |---|---|
-| [secure-cloud-lab](https://github.com/ele404/secure-cloud-lab) | The whole loop: Terraform builds an insecure AWS lab, my audit tool finds the problems, a one-variable change fixes them, a script compares the two reports |
+| [lanterna](https://github.com/ele404/lanterna) | An offline, rules-first pentest co-pilot: holds the whole engagement in one local place, suggests the next step with its reason (including links across hosts that are easy to miss) and drafts the report. Deterministic rules, optional local LLM, never touches a target |
+| [aws-security-audit](https://github.com/ele404/aws-security-audit) | Read-only audit of S3, security groups and IAM, plus offline analysis of CloudTrail logs: the misconfigurations an AWS account tends to accumulate |
+| [iam-paths](https://github.com/ele404/iam-paths) | Who can become administrator of an AWS account, and through which steps: the IAM privilege paths that are the cloud's real attack surface |
 | [terraform-aws-baseline](https://github.com/ele404/terraform-aws-baseline) | Terraform modules for a private network, a locked-down bucket, an instance without SSH and MFA enforced by policy |
-| [k8s-secure-app](https://github.com/ele404/k8s-secure-app) | A small app in a non-root container, with restrictive Kubernetes manifests and an image scan that blocks the build |
-| [ci-security-pipeline](https://github.com/ele404/ci-security-pipeline) | Reusable GitHub Actions workflows for tests, secrets, dependencies and containers |
 | [actions-audit](https://github.com/ele404/actions-audit) | Finds the GitHub Actions patterns that let a stranger run code in a pipeline or steal its secrets |
-| [reconmap](https://github.com/ele404/reconmap) | Recon for authorized labs: host discovery, nmap in phases, DNS mapping, suggested next commands |
+| [k8s-secure-app](https://github.com/ele404/k8s-secure-app) | A small app in a non-root container, with restrictive Kubernetes manifests and an image scan that blocks the build |
 
 ## Everything else
 
 **Cloud security**
 
-- [aws-security-audit](https://github.com/ele404/aws-security-audit): read-only audit of S3, security groups and IAM, plus offline analysis of CloudTrail logs
-- [iam-paths](https://github.com/ele404/iam-paths): who can become administrator of an AWS account, and through which steps
+- [secure-cloud-lab](https://github.com/ele404/secure-cloud-lab): the whole loop in one place — Terraform builds an insecure AWS lab, the audit tool finds the problems, a one-variable change fixes them, a script compares the two reports
 - [canarykeys](https://github.com/ele404/canarykeys): decoy AWS keys that send an email the first time someone uses them
 
-**Infrastructure**
+**Infrastructure and pipelines**
 
+- [ci-security-pipeline](https://github.com/ele404/ci-security-pipeline): reusable GitHub Actions workflows for tests, secrets, dependencies and containers
 - [ansible-ubuntu-hardening](https://github.com/ele404/ansible-ubuntu-hardening): hardens Ubuntu Server without locking you out
 
 **Pentest tooling, for authorized labs only**
 
+- [reconmap](https://github.com/ele404/reconmap): recon for authorized labs — host discovery, nmap in phases, DNS mapping, suggested next commands
 - [pentest-scripts](https://github.com/ele404/pentest-scripts): port scanner, web enumerator and read-only service checks
 - [pentest-reporter](https://github.com/ele404/pentest-reporter): turns tool output and findings into a report, with a CVSS 3.1 calculator
-- [lanterna](https://github.com/ele404/lanterna): an offline, rules-first pentest co-pilot that keeps the whole engagement state, suggests the next step with its reason (including links across hosts that are easy to miss) and drafts the report. The full version, the one to install.
-- [lanterna-mvp](https://github.com/ele404/lanterna-mvp): the original proof-of-concept behind it, smaller and simpler to read
+- [lanterna-mvp](https://github.com/ele404/lanterna-mvp): the original proof-of-concept behind lanterna, smaller and simpler to read
 
 **Notes**
 
