@@ -1,6 +1,6 @@
 # Hi, I'm Alexandro Cavociello
 
-IT student at ITS Umbria Academy (Digital Infrastructures and Cloud Management, Italy) and part-time student in Computer Science for Digital Communication at the University of Camerino (UNICAM), heading towards cloud security and DevOps. So far I have published one Python tool with automated tests, and my study notes for the eJPT.
+IT student at ITS Umbria Academy (Digital Infrastructures and Cloud Management, Italy) and part-time student in Computer Science for Digital Communication at the University of Camerino (UNICAM), heading towards cloud security and DevOps. These are the projects I learn with: small tools and infrastructure code, tested and documented, each with a plain list of what it does not do.
 
 ## Certifications
 
@@ -11,25 +11,42 @@ IT student at ITS Umbria Academy (Digital Infrastructures and Cloud Management, 
 | AWS Certified Cloud Practitioner | Planned |
 | HashiCorp Terraform Associate | Planned |
 
-## Projects
+## Start here
 
-### Software: [reconmap](https://github.com/ele404/reconmap)
+| Project | What it shows |
+|---|---|
+| [secure-cloud-lab](https://github.com/ele404/secure-cloud-lab) | The whole loop: Terraform builds an insecure AWS lab, my audit tool finds the problems, a one-variable change fixes them, a script compares the two reports |
+| [terraform-aws-baseline](https://github.com/ele404/terraform-aws-baseline) | Terraform modules for a private network, a locked-down bucket, an instance without SSH and MFA enforced by policy |
+| [k8s-secure-app](https://github.com/ele404/k8s-secure-app) | A small app in a non-root container, with restrictive Kubernetes manifests and an image scan that blocks the build |
+| [ci-security-pipeline](https://github.com/ele404/ci-security-pipeline) | Reusable GitHub Actions workflows for tests, secrets, dependencies and containers |
+| [actions-audit](https://github.com/ele404/actions-audit) | Finds the GitHub Actions patterns that let a stranger run code in a pipeline or steal its secrets |
+| [reconmap](https://github.com/ele404/reconmap) | Recon for authorized labs: host discovery, nmap in phases, DNS mapping, suggested next commands |
 
-[![CI](https://github.com/ele404/reconmap/actions/workflows/ci.yml/badge.svg)](https://github.com/ele404/reconmap/actions/workflows/ci.yml)
+## Everything else
 
-A single-file recon tool for authorized labs: host discovery, nmap scans in phases, DNS mapping (records, zone transfer, subdomain brute force, crt.sh), and suggested next commands per service.
+**Cloud security**
 
-- More than 140 tests that need no network and no nmap, run by [CI](https://github.com/ele404/reconmap/blob/main/.github/workflows/ci.yml) on Python 3.9 and 3.13
-- Python standard library only; the `scan` command also needs nmap
-- What it does not do, and what was not tested, is written in its [limitations](https://github.com/ele404/reconmap#limitations)
+- [aws-security-audit](https://github.com/ele404/aws-security-audit): read-only audit of S3, security groups and IAM, plus offline analysis of CloudTrail logs
+- [iam-paths](https://github.com/ele404/iam-paths): who can become administrator of an AWS account, and through which steps
+- [canarykeys](https://github.com/ele404/canarykeys): decoy AWS keys that send an email the first time someone uses them
 
-### Documentation: [ejpt-notes](https://github.com/ele404/ejpt-notes)
+**Infrastructure**
 
-My methodology and command notes for the eJPT, by course module and by exam domain. It is study material, not software: automated checks cover links and structure, not the commands.
+- [ansible-ubuntu-hardening](https://github.com/ele404/ansible-ubuntu-hardening): hardens Ubuntu Server without locking you out
 
-### Next
+**Pentest tooling, for authorized labs only**
 
-More enumeration tools and a report generator for the pentest side, then AWS security auditing, Terraform and Ansible. None of these is public yet, and I am still learning the cloud and DevOps part.
+- [pentest-scripts](https://github.com/ele404/pentest-scripts): port scanner, web enumerator and read-only service checks
+- [pentest-reporter](https://github.com/ele404/pentest-reporter): turns tool output and findings into a report, with a CVSS 3.1 calculator
+- [lanterna-mvp](https://github.com/ele404/lanterna-mvp): an offline notebook that keeps the state of a lab engagement and suggests the next step, with the reason
+
+**Notes**
+
+- [ejpt-notes](https://github.com/ele404/ejpt-notes): my methodology and command notes for the eJPT
+
+## What has not been proven yet
+
+I am still learning the cloud part. The AWS and Terraform projects have run against an emulator (moto), not a real account; the Ansible playbook has not been applied to a real server, and the Kubernetes manifests have been validated but not deployed. Each README says what was tested and how.
 
 ## How I work
 
