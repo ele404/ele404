@@ -38,7 +38,8 @@ IT student at ITS Umbria Academy (Digital Infrastructures and Cloud Management, 
 
 - [pentest-scripts](https://github.com/ele404/pentest-scripts): port scanner, web enumerator and read-only service checks
 - [pentest-reporter](https://github.com/ele404/pentest-reporter): turns tool output and findings into a report, with a CVSS 3.1 calculator
-- [lanterna-mvp](https://github.com/ele404/lanterna-mvp): an offline notebook that keeps the state of a lab engagement and suggests the next step, with the reason
+- [lanterna](https://github.com/ele404/lanterna): an offline, rules-first pentest co-pilot that keeps the whole engagement state, suggests the next step with its reason (including links across hosts that are easy to miss) and drafts the report. The full version, the one to install.
+- [lanterna-mvp](https://github.com/ele404/lanterna-mvp): the original proof-of-concept behind it, smaller and simpler to read
 
 **Notes**
 
