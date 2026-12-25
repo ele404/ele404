@@ -39,7 +39,6 @@ IT student at ITS Umbria Academy (Digital Infrastructures and Cloud Management, 
 - [reconmap](https://github.com/ele404/reconmap): recon for authorized labs — host discovery, nmap in phases, DNS mapping, suggested next commands
 - [pentest-scripts](https://github.com/ele404/pentest-scripts): port scanner, web enumerator and read-only service checks
 - [pentest-reporter](https://github.com/ele404/pentest-reporter): turns tool output and findings into a report, with a CVSS 3.1 calculator
-- [lanterna-mvp](https://github.com/ele404/lanterna-mvp): the original proof-of-concept behind lanterna, smaller and simpler to read
 
 **Notes**
 
