@@ -42,7 +42,7 @@ IT student at ITS Umbria Academy (Digital Infrastructures and Cloud Management, 
 
 **Notes**
 
-- [ejpt-notes](https://github.com/ele404/ejpt-notes): my methodology and command notes for the eJPT
+- [ejptv2-notes](https://github.com/ele404/ejptv2-notes): my methodology and command notes for the eJPT
 
 ## What has not been proven yet
 
